@@ -1,0 +1,49 @@
+{
+  "_meta": {
+    "floor_number": 1,
+    "name": "TBD",
+    "status": "UNBUILT",
+    "notes": "Popolare in Build Session; poi cambiare status in SEALED."
+  },
+  "event_tables": {
+    "enter_area": [],
+    "rest": [],
+    "kill_enemy": [],
+    "linger": [],
+    "open_loot": []
+  },
+  "chaos_clock": {
+    "min_interval_minutes": 20,
+    "max_interval_minutes": 40,
+    "events": []
+  },
+  "loot_tables": {
+    "tiers": {
+      "common": {
+        "weight": 50,
+        "items": []
+      },
+      "uncommon": {
+        "weight": 30,
+        "items": []
+      },
+      "rare": {
+        "weight": 12,
+        "items": []
+      },
+      "legendary": {
+        "weight": 5,
+        "items": []
+      },
+      "chaos": {
+        "weight": 3,
+        "items": []
+      }
+    },
+    "zones": {}
+  },
+  "encounter_modifiers": {
+    "trigger_chance_percent": 50,
+    "modifiers": []
+  }
+}

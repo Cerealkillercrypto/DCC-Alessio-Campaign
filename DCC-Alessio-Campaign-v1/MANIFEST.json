@@ -1,0 +1,203 @@
+{
+  "name": "DCC-Alessio-Campaign-v1",
+  "created": "2026-08-26T21:10:30.268502+00:00",
+  "status": "PRE-CAMPAIGN / SESSION ZERO",
+  "files": {
+    ".gitignore": {
+      "sha256": "9bd6e899cf8215881a3d4d70d60c8d33679b01b1bba86953582f68e88ae23658",
+      "bytes": 67
+    },
+    "00_Campaign/Build_Session_Protocol.md": {
+      "sha256": "3bd4a17792f1a81261ca2471b2b616c7012480410a3f580e2711ebdd8ca3fed0",
+      "bytes": 1155
+    },
+    "00_Campaign/Campaign_Spine.md": {
+      "sha256": "ea9531c09f647de78d0e34daa2aedf9c2753220bb9490bfc176e1f2cc525eba6",
+      "bytes": 180
+    },
+    "00_Campaign/Character_Index.md": {
+      "sha256": "11c6f5bb741c6149617e4b2d723792789f65c65c4f83ac4437c384b47b5e9546",
+      "bytes": 182
+    },
+    "00_Campaign/Chat_System.md": {
+      "sha256": "8e3e0b7a43485b225d692ab633315ea19dcda737565baa1c9dbfac791b2d9b17",
+      "bytes": 770
+    },
+    "00_Campaign/Combat_Cheat_Sheet.md": {
+      "sha256": "5e42c98894b18cc4637c716d2715904d5e5b557c54404ad63e234be2c10278a2",
+      "bytes": 4093
+    },
+    "00_Campaign/Contract_Obligation_Log.md": {
+      "sha256": "b0ce51839e1b4e2318da53b7ec266b612cfe83b23d1636c91c30816092ad4393",
+      "bytes": 152
+    },
+    "00_Campaign/Crafting_Log.md": {
+      "sha256": "41dea9fa026a5861323aab117f3204de82f767df1d6f5c77b8c62da2f5bf03bb",
+      "bytes": 101
+    },
+    "00_Campaign/Crawler_Dossiers.md": {
+      "sha256": "d4fa6a04d41adf7a947a2eb0be29f58b34d5016e0b94fc4b50b9dd7bbb043a5e",
+      "bytes": 611
+    },
+    "00_Campaign/Discovery_Index.md": {
+      "sha256": "3b6303aba8fca1ccef9216c208ecf4a656b18f3d64cd0706b6e92f0a507f7db6",
+      "bytes": 132
+    },
+    "00_Campaign/Dungeon_State_Log.md": {
+      "sha256": "2b4da5c6782a395559969bb819770c6177b5b5d680bcc747cca1ed68096d38a6",
+      "bytes": 147
+    },
+    "00_Campaign/Health_Check_Template.md": {
+      "sha256": "fd63483b042d47a6b7a2f95e1bc108b1b05b318de89376009c085b65a456fec6",
+      "bytes": 600
+    },
+    "00_Campaign/Master_Inventory.md": {
+      "sha256": "83edbf145800a60897a9fb0ea47830705a2feac3052b0df9c1ca0383908bbd3e",
+      "bytes": 134
+    },
+    "00_Campaign/Moments_Log.md": {
+      "sha256": "ae2651397c2cd833f9a29cba4076ba5505cd588afa78194deb9700ff08baeea0",
+      "bytes": 159
+    },
+    "00_Campaign/Pet_Companion_Registry.md": {
+      "sha256": "50da38a75f042d6a0ac6ee053a57daefbb109a84461c966cc98410f52a0a94c4",
+      "bytes": 121
+    },
+    "00_Campaign/Play_Session_Protocol.md": {
+      "sha256": "73ef0f7b565459818af36c7b9ac291bec02ba3b9a0733a752867f760a5def2e7",
+      "bytes": 1268
+    },
+    "00_Campaign/Reputation_Ledger.md": {
+      "sha256": "b8e3a7b55e15817e5a9b18cee8ed6dc00fbb900cd7573bf5a39082f29a322a97",
+      "bytes": 112
+    },
+    "00_Campaign/Session_Zero_Protocol.md": {
+      "sha256": "2404a5c5391ddeab0e96f7f785f246d46dae81b175beb3c2b21478e0748ebb82",
+      "bytes": 1210
+    },
+    "00_Campaign/Story_Session_Protocol.md": {
+      "sha256": "011781b604ad4aaba83bae62987f0d584eb202df38dae4e056f12d70f7714dd4",
+      "bytes": 724
+    },
+    "00_Campaign/Thread_Tracker.md": {
+      "sha256": "8ab77163b1b50c8295e3cb9efbfec1a07e12032c901e4bf129cd24189a66ad58",
+      "bytes": 215
+    },
+    "00_Campaign/Voice_Bible.md": {
+      "sha256": "2d956efe0f02e76850edf602c9197c73140bfd3900c9d6941e27d0da565d75cf",
+      "bytes": 230
+    },
+    "01_Characters/README.md": {
+      "sha256": "6ed4f01e73b86ebfef43a2b0204c9857f25befd7e8fda998342341ca7b176cc5",
+      "bytes": 149
+    },
+    "01_Characters/templates/NPC_Template.md": {
+      "sha256": "e45ecdfcdb65eccbf2606d7536bb6fbee65836b9fa044a3fa7763fec286469bc",
+      "bytes": 374
+    },
+    "02_Floors/Floor_01/Floor_01_Design_Template.md": {
+      "sha256": "dc116cd193c7e86b9b8ea8a5f234ee1e5b234a6c34844e5d719fb9159b95a446",
+      "bytes": 794
+    },
+    "02_Floors/Floor_01/README.md": {
+      "sha256": "6731b48bccc0ebfa2b5d5133f6436c461019d7a80af7f9420c9c79735db4d52a",
+      "bytes": 327
+    },
+    "02_Floors/Floor_01/floor_01_tables.json": {
+      "sha256": "6fe02c7fc96cf9af150fc99d12d28b23cf011598f07b06fa6b28a1d9d6dece5a",
+      "bytes": 881
+    },
+    "02_Floors/_Index.md": {
+      "sha256": "f6dd56fbe6e32646d558d8278767ba1c464fbe7d1b39d319ee435237f557d855",
+      "bytes": 179
+    },
+    "03_Sessions/README.md": {
+      "sha256": "421c86fc652fa066d1cc8f49277b8967d17d332db33537984a03ba0ba2cbb3bc",
+      "bytes": 216
+    },
+    "03_Sessions/templates/Session_Handoff_Template.md": {
+      "sha256": "04f408a7b747433f56ddc421bfa6ae77cb3c4238ec65094231b7b55bb2851a80",
+      "bytes": 284
+    },
+    "03_Sessions/templates/Session_Recap_Template.md": {
+      "sha256": "4dca3994b6fb11debab7ab785c2caca2f716a93b6c8f52ccbbfd471210b00729",
+      "bytes": 80
+    },
+    "03_Sessions/templates/Session_Save_Template.md": {
+      "sha256": "5db24aa113f323599d6eec513a8efa4921dc5584d986f4605c4e21af27cf9679",
+      "bytes": 321
+    },
+    "04_Chaos_Engine/README.md": {
+      "sha256": "77775d89900f397e9540974451056f2b02d736614b23785dc2823a9990e39574",
+      "bytes": 656
+    },
+    "04_Chaos_Engine/TABLE_FORMAT.md": {
+      "sha256": "666df4a54225b15eff83631d56c1f050d0ca77684290085b1584eadf99026173",
+      "bytes": 1011
+    },
+    "04_Chaos_Engine/__pycache__/chaos_engine.cpython-313.pyc": {
+      "sha256": "ab03cea59ba8755f937a542a01c22445be91f7c03c9af3e3a63567adffad8239",
+      "bytes": 7736
+    },
+    "04_Chaos_Engine/__pycache__/test_engine.cpython-313.pyc": {
+      "sha256": "ba32306466851caa94c44a0fcbbc288d8634d5ab3f322b896a0f08def18860f2",
+      "bytes": 1581
+    },
+    "04_Chaos_Engine/chaos_engine.py": {
+      "sha256": "1ca34537af61d97a845469aa56a0aca74de8f1ff9ea70701e09d6e7494d9f081",
+      "bytes": 4257
+    },
+    "04_Chaos_Engine/context_checkpoint.py": {
+      "sha256": "a2049c2a0241516a0fc03e905976f7cc44da995a11ebd89f4e7589e0247f6c69",
+      "bytes": 507
+    },
+    "04_Chaos_Engine/requirements.txt": {
+      "sha256": "0e7c05b8dacca596fa9ac126ff4da8b40146ae761b6d6a2bc0d9aa7414ba4a1d",
+      "bytes": 30
+    },
+    "04_Chaos_Engine/rollback.py": {
+      "sha256": "03248372e7cd3d131b4c4e0a151d45e25552b716f30ae41b2ab768d1fc08996c",
+      "bytes": 936
+    },
+    "04_Chaos_Engine/snapshot.py": {
+      "sha256": "0a79a3d157affed6ce8e0b7bce400c6c836809c33583101e8af712344dda3903",
+      "bytes": 1320
+    },
+    "04_Chaos_Engine/test_engine.py": {
+      "sha256": "fca3ea56cc19a393534f1133d3d86c0d94e8dfd8f4478c3c410f3d1c19e45018",
+      "bytes": 563
+    },
+    "04_Chaos_Engine/validate_floor_tables.py": {
+      "sha256": "d21c47ae76eebfbbec3fdd966b5239138fbfe6d2a26e0359f409c2afb48d318e",
+      "bytes": 2328
+    },
+    "05_Snapshots/.gitkeep": {
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "bytes": 0
+    },
+    "05_Snapshots/README.md": {
+      "sha256": "78bfd7b1aaa0be2478636e76dbfe07fb6bdbf94b62e7b9e3d39ecb2241221304",
+      "bytes": 265
+    },
+    "CHATGPT_PROJECT_INSTRUCTIONS.md": {
+      "sha256": "54fc3b4ff50775e6af40a67855dd93821ea6ce4c956319242ab6e3cc6727286b",
+      "bytes": 1284
+    },
+    "Master_File_Index.md": {
+      "sha256": "b736880994dc599c153d0592d3948d6e8a74e4e39c813d0a38b148e45749a8d9",
+      "bytes": 2313
+    },
+    "README.md": {
+      "sha256": "bbecc6943133871d7b9ddb943c833d94aeebd958883208fbc5256cab416696e0",
+      "bytes": 2387
+    },
+    "SOURCE_NOTES.md": {
+      "sha256": "ce2edaa08a7e45db20d2539186ac03fb498dadd4fe964fbe53acf07870584fbd",
+      "bytes": 806
+    },
+    "UPLOAD_TO_GITHUB.md": {
+      "sha256": "5743c99b2c49088f297044cac643aedb4842ae107e3df7bdaeffbc6b852f8b25",
+      "bytes": 748
+    }
+  }
+}
